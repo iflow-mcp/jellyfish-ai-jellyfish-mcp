@@ -1,0 +1,1 @@
+{"serverConfig": "{\"mcpServers\":{\"jellyfish-mcp\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/jellyfish-ai-jellyfish-mcp\"],\"env\":{\"JELLYFISH_API_TOKEN\":\"${JELLYFISH_API_TOKEN}\"},\"values\":{\"JELLYFISH_API_TOKEN\":{\"type\":\"string\",\"title\":\"API密钥\",\"description\":\"从Jellyfish实例的API Export页面获取API token\",\"default\":\"test_token_for_local_testing\"}}}}}"}
